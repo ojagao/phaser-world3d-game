@@ -1,0 +1,33 @@
+{
+  "name": "michishio-tourou-gassen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ミチシオ灯籠合戦 (Phaser 4 World3D)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "typecheck:scope": "node scripts/typecheck-scope.mjs",
+    "check:deps": "node scripts/check-deps.mjs",
+    "test": "vitest run",
+    "test:stats": "vitest run --config vitest.stats.config.ts",
+    "test:coverage": "vitest run --coverage",
+    "e2e": "playwright test",
+    "shots": "playwright test e2e/shots.spec.ts"
+  },
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/pngjs": "^6.0.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
